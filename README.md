@@ -122,3 +122,45 @@ Raw LOBSTER data is proprietary and is not included in this public repository. A
 - Examine nonlinear relationships between order flow and returns.
 - Compare market impact across stocks with different liquidity characteristics.
 - Evaluate predictive performance and alternative model specifications.
+## Market Impact Persistence Analysis — December 2026
+
+### Research Extension
+
+This analysis extends the initial next-minute market impact framework to investigate the persistence of signed trade-flow imbalance across multiple prediction horizons.
+
+### Methodology
+
+- 12 stocks: AXP, BA, CAT, CRM, CSCO, CVX, GS, HD, HON, IBM, MMM, and VZ.
+- Six prediction horizons: 1, 2, 5, 10, 15, and 30 minutes.
+- 72 OLS regression models.
+- Normalized signed trade-flow imbalance as the explanatory variable.
+- Cumulative forward midpoint returns measured in basis points.
+- Newey–West HAC standard errors.
+- Forward returns restricted to the same trading session.
+
+### Preliminary Findings
+
+The estimated relationship between trade-flow imbalance and future returns varies across stocks and prediction horizons. Some stocks exhibit persistent positive coefficients, while others demonstrate declining coefficients or potential reversals at longer horizons.
+
+These preliminary findings motivate further investigation into stock-specific liquidity characteristics and market impact persistence.
+
+### Visualizations
+
+![Market Impact Persistence](results/market_impact_persistence.png)
+
+![Market Impact Horizon Heatmap](results/market_impact_horizon_heatmap.png)
+
+### Research Outputs
+
+- `notebooks/05_market_impact_persistence.ipynb`
+- `results/12_stock_horizon_regression_summary.csv`
+- `results/market_impact_persistence.png`
+- `results/market_impact_horizon_heatmap.png`
+
+### Next Steps
+
+- Validate statistical significance and robustness across prediction horizons.
+- Complete event-based Order Flow Imbalance implementation.
+- Estimate Kyle's Lambda across stocks.
+- Investigate liquidity and market impact relationships.
+- Conduct out-of-sample predictive validation.
