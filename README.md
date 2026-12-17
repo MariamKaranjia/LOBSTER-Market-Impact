@@ -164,3 +164,42 @@ These preliminary findings motivate further investigation into stock-specific li
 - Estimate Kyle's Lambda across stocks.
 - Investigate liquidity and market impact relationships.
 - Conduct out-of-sample predictive validation.
+## Event-Based Order Flow Imbalance — December 17, 2026
+
+Extended the market impact framework from executed
+trade-flow imbalance to event-based order flow
+imbalance (OFI) using reconstructed best bid and
+ask prices and queue sizes.
+
+### Research Extensions
+
+- Event-level order book reconstruction
+- Minute-level OFI aggregation
+- Single-day and multi-day regression comparisons
+- Five-stock pilot: AXP, BA, CAT, CRM, and CVX
+- Daily robustness and outlier sensitivity tests
+- Empirical Kyle's Lambda estimation
+- Depth-adjusted OFI models
+- Linear, square-root, and cube-root impact models
+- Chronological out-of-sample validation
+
+### Preliminary Findings
+
+Event-based OFI demonstrated higher contemporaneous
+explanatory power than executed trade imbalance
+across all five stocks in the pilot sample.
+
+The improvement in next-minute return prediction
+was considerably weaker.
+
+### Next Steps
+
+- Independently validate order book reconstruction
+- Investigate unusually large CVX results
+- Review robustness and statistical significance
+- Refine statistical inference
+- Extend analysis across the full trading year
+- Conduct rolling out-of-sample validation
+- Prepare the research manuscript
+
+All findings remain preliminary.
