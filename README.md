@@ -201,5 +201,58 @@ was considerably weaker.
 - Extend analysis across the full trading year
 - Conduct rolling out-of-sample validation
 - Prepare the research manuscript
+## December 17, 2026 — Expanded Event-Based OFI Analysis
 
-All findings remain preliminary.
+### Research Expansion
+
+The event-based Order Flow Imbalance (OFI) analytical framework has been expanded from five stocks to twelve stocks:
+
+AXP, BA, CAT, CRM, CSCO, CVX, GS, HD, HON, IBM, MMM, and VZ.
+
+### Dataset Scope
+
+- 12 Dow Jones Industrial Average constituents
+- 10 trading days per stock
+- Target sample of 120 stock-days
+- Maximum of 46,800 minute-level observations before trading-calendar adjustments and data-quality exclusions
+
+### Analytical Framework
+
+The expanded research framework includes:
+
+1. Event-level order-book reconstruction and OFI calculation
+2. Contemporaneous market impact regressions
+3. Next-minute return predictability
+4. Cross-stock OFI and executed trade imbalance comparisons
+5. Daily robustness analysis
+6. Outlier sensitivity analysis
+7. Empirical Kyle's Lambda estimation
+8. Depth-adjusted OFI models
+9. Linear, square-root, and cube-root market impact specifications
+10. Chronological out-of-sample predictive validation
+11. Multivariate market impact regressions
+12. Incremental explanatory contribution of OFI
+13. Intraday liquidity and volatility analysis
+14. Trading-calendar-adjusted coverage analysis
+15. Order-book reconstruction and data-quality diagnostics
+
+### Research Outputs
+
+The analytical pipeline generates regression summaries, comparative visualizations, robustness tests, predictive performance metrics, and a consolidated master research summary.
+
+### Current Research Status
+
+The 12-stock pilot analytical framework has been implemented. Numerical results and reconstruction diagnostics remain subject to verification before full-year processing.
+
+### Next Steps
+
+- Complete reconstruction and data-quality validation.
+- Expand event-based OFI processing to the full annual dataset.
+- Implement checkpointing for large-scale data processing.
+- Conduct rolling out-of-sample validation.
+- Generate final empirical results.
+- Prepare the research manuscript.
+
+### Data Availability
+
+Proprietary LOBSTER source data are excluded from the public repository. Redistribution of derived research outputs is subject to applicable data licensing restrictions.

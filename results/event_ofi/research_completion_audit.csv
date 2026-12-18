@@ -1,0 +1,13 @@
+Analysis,Stocks,Rows,Missing_Stocks,Unexpected_Stocks,Status
+Primary Regressions,12,48,,,PASS
+Performance Summary,12,24,,,PASS
+Daily Robustness,12,120,,,PASS
+Outlier Sensitivity,12,36,,,PASS
+Kyle Lambda,12,12,,,PASS
+Depth Adjusted OFI,12,48,,,PASS
+Nonlinear Impact,12,36,,,PASS
+Out of Sample,12,48,,,PASS
+Multivariate Regression,12,72,,,PASS
+Incremental Contribution,12,24,,,PASS
+Intraday Liquidity,12,48,,,PASS
+Master Summary,12,12,,,PASS
